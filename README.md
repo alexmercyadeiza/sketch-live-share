@@ -1,6 +1,6 @@
 # Sketch Live Share
 
-[Download Sketch 0.4.0 for Apple silicon Macs](https://github.com/alexmercyadeiza/sketch-live-share/releases/download/v0.4.0/Sketch-Live-Share-0.4.0-Apple-Silicon-Notarized.dmg) · macOS 11 or later
+[Download Sketch 0.4.1 for Apple silicon Macs](https://github.com/alexmercyadeiza/sketch-live-share/releases/download/v0.4.1/Sketch-Live-Share-0.4.1-Apple-Silicon-Notarized.dmg) · macOS 11 or later
 
 ## Install or update
 
